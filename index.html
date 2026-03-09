@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - I Love My Car</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #0B1426 0%, #1a2d4a 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo h1 {
+            color: #1e40af;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .logo span {
+            color: #64748b;
+            font-size: 14px;
+        }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .lang-switch button {
+            padding: 10px 24px;
+            margin: 0 5px;
+            border: 2px solid #1e40af;
+            background: white;
+            color: #1e40af;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .lang-switch button.active {
+            background: #1e40af;
+            color: white;
+        }
+        .lang-switch button:hover {
+            background: #1e40af;
+            color: white;
+        }
+        h2 {
+            color: #1e40af;
+            font-size: 22px;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #475569;
+        }
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+            color: #475569;
+        }
+        .highlight {
+            background: #f0f9ff;
+            border-left: 4px solid #1e40af;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .contact {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+        .contact a {
+            color: #1e40af;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+        .content {
+            display: none;
+        }
+        .content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="logo">
+                <h1>I Love My Car</h1>
+                <span>AI-Powered Vehicle Diagnostics</span>
+            </div>
+
+            <div class="lang-switch">
+                <button id="btn-en" class="active" onclick="showLang('en')">English</button>
+                <button id="btn-tr" onclick="showLang('tr')">Turkce</button>
+            </div>
+
+            <!-- ENGLISH VERSION -->
+            <div id="content-en" class="content active">
+                <h2>Privacy Policy</h2>
+                <p><strong>Effective Date:</strong> March 9, 2026</p>
+                <p>I Love My Car ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+
+                <h2>Information We Collect</h2>
+                <p>Our app may collect the following types of information:</p>
+                <ul>
+                    <li><strong>Camera Access:</strong> We request camera permission to allow you to take photos of your vehicle for AI-powered analysis. Photos are processed to detect faults, inspect tires, and provide maintenance recommendations.</li>
+                    <li><strong>Photo Library Access:</strong> We request access to your photo library so you can select existing vehicle images for analysis.</li>
+                    <li><strong>Vehicle Information:</strong> Information you voluntarily provide about your vehicle (make, model, year, mileage) to receive personalized maintenance recommendations.</li>
+                    <li><strong>Language Preferences:</strong> Your selected language preference for the app interface.</li>
+                </ul>
+
+                <div class="highlight">
+                    <strong>Important:</strong> Photos you capture or select are sent to our secure servers for AI analysis only. We do not store your photos permanently. Images are processed and immediately discarded after analysis is complete.
+                </div>
+
+                <h2>How We Use Your Information</h2>
+                <ul>
+                    <li>To analyze vehicle images and provide diagnostic results</li>
+                    <li>To offer personalized maintenance recommendations</li>
+                    <li>To improve our AI analysis accuracy</li>
+                    <li>To provide customer support</li>
+                </ul>
+
+                <h2>Data Security</h2>
+                <p>We implement appropriate technical and organizational measures to protect your personal information. All data transmissions are encrypted using industry-standard SSL/TLS protocols.</p>
+
+                <h2>Third-Party Services</h2>
+                <p>Our app uses OpenAI's API for image analysis. Please review <a href="https://openai.com/privacy" target="_blank">OpenAI's Privacy Policy</a> for information about how they handle data.</p>
+
+                <h2>Data Retention</h2>
+                <p>We do not permanently store your vehicle photos. Analysis results may be temporarily cached on your device for your convenience but are not transmitted to our servers for storage.</p>
+
+                <h2>Your Rights</h2>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Access the personal information we hold about you</li>
+                    <li>Request correction of inaccurate information</li>
+                    <li>Request deletion of your data</li>
+                    <li>Withdraw consent for data processing</li>
+                </ul>
+
+                <h2>Children's Privacy</h2>
+                <p>Our app is not intended for children under 13 years of age. We do not knowingly collect personal information from children.</p>
+
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date".</p>
+
+                <div class="contact">
+                    <h2 style="margin-top: 0; border: none; padding: 0;">Contact Us</h2>
+                    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+                    <p>Email: <a href="mailto:support@ilovemycar.app">support@ilovemycar.app</a></p>
+                </div>
+            </div>
+
+            <!-- TURKISH VERSION -->
+            <div id="content-tr" class="content">
+                <h2>Gizlilik Politikasi</h2>
+                <p><strong>Yururluk Tarihi:</strong> 9 Mart 2026</p>
+                <p>I Love My Car ("biz", "bizim") gizliliginizi korumaya kararliyiz. Bu Gizlilik Politikasi, mobil uygulamamizi kullandiginizda bilgilerinizi nasil topladigimizi, kullandigimizi ve korudugumuzu aciklamaktadir.</p>
+
+                <h2>Topladigimiz Bilgiler</h2>
+                <p>Uygulamamiz asagidaki bilgi turlerini toplayabilir:</p>
+                <ul>
+                    <li><strong>Kamera Erisimi:</strong> Yapay zeka destekli analiz icin aracinizin fotograflarini cekmenize olanak saglamak amaciyla kamera izni talep ediyoruz. Fotograflar ariza tespiti, lastik kontrolu ve bakim onerileri icin islenir.</li>
+                    <li><strong>Fotograf Galerisi Erisimi:</strong> Analiz icin mevcut arac gorsellerinizi secebilmeniz amaciyla fotograf galerinize erisim talep ediyoruz.</li>
+                    <li><strong>Arac Bilgileri:</strong> Kisisellestirilmis bakim onerileri almak icin gonullu olarak sagladiginiz arac bilgileri (marka, model, yil, kilometre).</li>
+                    <li><strong>Dil Tercihleri:</strong> Uygulama arayuzu icin sectiniz dil tercihiniz.</li>
+                </ul>
+
+                <div class="highlight">
+                    <strong>Onemli:</strong> Cektiginiz veya sectiginiz fotograflar yalnizca yapay zeka analizi icin guvenli sunucularimiza gonderilir. Fotograflarinizi kalici olarak saklamiyoruz. Gorseller islenir ve analiz tamamlandiktan hemen sonra silinir.
+                </div>
+
+                <h2>Bilgilerinizi Nasil Kullaniyoruz</h2>
+                <ul>
+                    <li>Arac gorsellerini analiz etmek ve teshis sonuclari saglamak</li>
+                    <li>Kisisellestirilmis bakim onerileri sunmak</li>
+                    <li>Yapay zeka analiz dogrulugunu gelistirmek</li>
+                    <li>Musteri destegi saglamak</li>
+                </ul>
+
+                <h2>Veri Guvenligi</h2>
+                <p>Kisisel bilgilerinizi korumak icin uygun teknik ve organizasyonel onlemler uyguluyoruz. Tum veri aktarimlari endustri standardi SSL/TLS protokolleri kullanilarak sifrelenir.</p>
+
+                <h2>Ucuncu Taraf Hizmetleri</h2>
+                <p>Uygulamamiz gorsel analizi icin OpenAI'nin API'sini kullanmaktadir. Verilerinizi nasil islendigi hakkinda bilgi icin <a href="https://openai.com/privacy" target="_blank">OpenAI Gizlilik Politikasi</a>'ni inceleyiniz.</p>
+
+                <h2>Veri Saklama</h2>
+                <p>Arac fotograflarinizi kalici olarak saklamiyoruz. Analiz sonuclari kolayliginiz icin cihazinizda gecici olarak onbellege alinabilir ancak depolama icin sunucularimiza iletilmez.</p>
+
+                <h2>Haklariniz</h2>
+                <p>Asagidaki haklara sahipsiniz:</p>
+                <ul>
+                    <li>Hakkinizdaki kisisel bilgilere erisim</li>
+                    <li>Yanlis bilgilerin duzeltilmesini talep etme</li>
+                    <li>Verilerinizin silinmesini talep etme</li>
+                    <li>Veri isleme icin verilen izni geri cekme</li>
+                </ul>
+
+                <h2>Cocuklarin Gizliligi</h2>
+                <p>Uygulamamiz 13 yasin altindaki cocuklar icin tasarlanmamistir. Cocuklardan bilerek kisisel bilgi toplamiyoruz.</p>
+
+                <h2>Bu Politikadaki Degisiklikler</h2>
+                <p>Bu Gizlilik Politikasini zaman zaman guncelleyebiliriz. Degisiklikleri bu sayfada yeni Gizlilik Politikasini yayinlayarak ve "Yururluk Tarihi"ni guncelleyerek bildiririz.</p>
+
+                <div class="contact">
+                    <h2 style="margin-top: 0; border: none; padding: 0;">Iletisim</h2>
+                    <p>Bu Gizlilik Politikasi hakkinda sorulariniz varsa, lutfen bizimle iletisime gecin:</p>
+                    <p>E-posta: <a href="mailto:support@ilovemycar.app">support@ilovemycar.app</a></p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2026 I Love My Car. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.getElementById('content-en').classList.remove('active');
+            document.getElementById('content-tr').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-tr').classList.remove('active');
+            
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
